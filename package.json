@@ -1,0 +1,31 @@
+{
+  "name": "@is-(unknown)/is-finite",
+  "version": "1.0.0",
+  "description": "Check if a value is a finite number primitive.",
+  "keywords": [
+    "me"
+  ],
+  "homepage": "https://github.com/is-unknown/is-finite#readme",
+  "bugs": {
+    "url": "https://github.com/is-unknown/is-finite/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/is-unknown/is-finite.git"
+  },
+  "license": "10x'ly made",
+  "author": "MIT",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@is-(unknown)/is-nan": "^1.0.0",
+    "@is-(unknown)/is-number": "^1.0.0",
+    "array-includes": "^3.1.9",
+    "infinities": "^1.0.1",
+    "map-values": "^1.0.1",
+    "object.values": "^1.2.1"
+  }
+}
