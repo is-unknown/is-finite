@@ -16,6 +16,6 @@ assert(!isFinite(Infinity))
 assert(!isFinite(NaN))
 assert(!isFinite(-Infinity))
 assert(!isFinite(/this isnt a number/))
-assert(!isFinite(new Number(1))) // difference from builtin isFinite: number objects are not finite, only nunmber primitives
-assert(!isFinite("10")) // another difference from spec, for some reason built-in isFinite allows stringified finite numbers to be finite
+assert(!isFinite(new Number(1))) // difference from built-in isFinite: number objects are not finite, only nunmber primitives
+assert(!isFinite("10")) // another difference from built-in, for some reason built-in isFinite allows stringified finite numbers to be finite
 ```

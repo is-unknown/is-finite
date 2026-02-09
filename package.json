@@ -1,6 +1,6 @@
 {
   "name": "@is-(unknown)/is-finite",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Check if a value is a finite number primitive.",
   "keywords": [
     "me"
@@ -24,6 +24,9 @@
     "@is-(unknown)/is-nan": "^1.0.0",
     "@is-(unknown)/is-number": "^1.0.0",
     "array-includes": "^3.1.9",
+    "basic-functions": "^1.0.6",
+    "es-logical-and-operator": "^1.0.0",
+    "es-logical-not-operator": "^1.0.0",
     "infinities": "^1.0.1",
     "map-values": "^1.0.1",
     "object.values": "^1.2.1"
